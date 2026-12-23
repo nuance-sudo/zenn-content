@@ -24,13 +24,13 @@ https://www.city.toyama.lg.jp/business/shokogyo/1010599/1012303.html
 
 ちなみに「総曲輪」、これで「そうがわ」と読みます。人通りよりも、読み方を当てるほうが難しいかもしれません。
 
-![富山駅周辺の観測地点（1〜13）](/images/kanburi-chronos3-toyama/toyama-station-cameras.png)
+![富山駅周辺（地点1〜13）](/images/kanburi-chronos3-toyama/toyama-station-cameras.png)
 
-*富山駅周辺の観測地点（1〜13）。出典：[富山市 AI カメラシステム](https://toyama-ai.com/toyama_aicamera/data.html)（地図データ：Map Data © Google）*
+*富山駅周辺（地点1〜13）。出典：[富山市 AI カメラシステム](https://toyama-ai.com/toyama_aicamera/data.html)（地図データ：Map Data © Google）*
 
-![総曲輪・西町周辺の観測地点（14〜27）](/images/kanburi-chronos3-toyama/sogawa-cameras.png)
+![総曲輪・西町周辺（地点14〜27）](/images/kanburi-chronos3-toyama/sogawa-cameras.png)
 
-*総曲輪・西町周辺の観測地点（14〜27）。出典：[富山市 AI カメラシステム](https://toyama-ai.com/toyama_aicamera/data.html)（地図データ：Map Data © Google）*
+*総曲輪・西町周辺（地点14〜27）。出典：[富山市 AI カメラシステム](https://toyama-ai.com/toyama_aicamera/data.html)（地図データ：Map Data © Google）*
 
 ## Chronos-3 で人通りを予測する
 
@@ -111,9 +111,7 @@ today_medians = [
 
 ### 12 月 5 日（土）の予測
 
-土曜日に 1 時間だけ、試験出店の候補地を下見に行くなら、何時ごろがよさそうでしょうか。商店街と駅で、人通りのピークを見比べてみます。
-
-商店街の地図の 17 番は、百貨店の富山大和と専門店が入る[総曲輪フェリオ](https://www.ferio.ne.jp/)の北西側です。もう 1 地点は、富山駅の地図で 6 番の駅構内・南側です。
+土曜日に 1 時間だけ、試験出店の候補地を下見に行くなら、何時ごろがよさそうでしょうか。総曲輪フェリオ（地点17）と富山駅構内南側（地点6）で、人通りのピークを見比べてみます。
 
 予測のずれは人数と割合で比べました。どちらも小さいほど正確です。
 
@@ -125,8 +123,8 @@ today_medians = [
 ```html-embed
 <div class="kd" lang="ja">
 <div class="when">2026年12月5日（土）｜5〜23時台の通過数</div>
-<input type="radio" id="kd17" name="places" aria-label="総曲輪フェリオ北西側" checked><input type="radio" id="kd06" name="places" aria-label="富山駅構内・南側">
-<div class="places"><label for="kd17">総曲輪フェリオ北西側</label><label for="kd06">富山駅構内・南側</label></div>
+<input type="radio" id="kd17" name="places" aria-label="総曲輪フェリオ（地点17）" checked><input type="radio" id="kd06" name="places" aria-label="富山駅構内南側（地点6）">
+<div class="places"><label for="kd17">総曲輪フェリオ（地点17）</label><label for="kd06">富山駅構内南側（地点6）</label></div>
 <input type="radio" id="kdaverage" name="models" aria-label="4週平均"><input type="radio" id="kdmini" name="models" aria-label="Mini" checked><input type="radio" id="kdsmall" name="models" aria-label="Small"><input type="radio" id="kdbase" name="models" aria-label="Base">
 <div class="models"><label for="kdaverage">4週平均</label><label for="kdmini">Mini</label><label for="kdsmall">Small</label><label for="kdbase">Base</label></div>
 
@@ -138,7 +136,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>1,500</span></div><div class="guide" style="top:33.333%"><span>1,000</span></div><div class="guide" style="top:66.667%"><span>500</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ北西側の実測と4週平均の予測。実測のピークは14時台、予測は14時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ（地点17）の実測と4週平均の予測。実測のピークは14時台、予測は14時台。">
 <path d="M0 129.98V126.28 M20 126.81V123.22 M40 125.84V121.84 M60 120.03V119.04 M80 113.87V110.73 M100 80.17V89.67 M120 57.55V79.40 M140 54.74V73.22 M160 54.12V73.08 M180 28.95V64.99 M200 45.32V69.63 M220 59.58V76.03 M240 61.69V77.59 M260 91.61V91.06 M280 95.04V106.24 M300 103.84V115.08 M320 119.06V118.34 M340 122.67V123.31 M360 120.12V125.93" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,129.98 20,126.81 40,125.84 60,120.03 80,113.87 100,80.17 120,57.55 140,54.74 160,54.12 180,28.95 200,45.32 220,59.58 240,61.69 260,91.61 280,95.04 300,103.84 320,119.06 340,122.67 360,120.12" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,126.28 20,123.22 40,121.84 60,119.04 80,110.73 100,89.67 120,79.40 140,73.22 160,73.08 180,64.99 200,69.63 220,76.03 240,77.59 260,91.06 280,106.24 300,115.08 320,118.34 340,123.31 360,125.93" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -159,7 +157,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>1,500</span></div><div class="guide" style="top:33.333%"><span>1,000</span></div><div class="guide" style="top:66.667%"><span>500</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ北西側の実測とMiniの予測。実測のピークは14時台、予測は14時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ（地点17）の実測とMiniの予測。実測のピークは14時台、予測は14時台。">
 <path d="M0 129.98V125.63 M20 126.81V124.73 M40 125.84V121.06 M60 120.03V117.36 M80 113.87V108.86 M100 80.17V82.17 M120 57.55V67.38 M140 54.74V54.89 M160 54.12V54.49 M180 28.95V51.00 M200 45.32V57.13 M220 59.58V67.64 M240 61.69V73.21 M260 91.61V86.47 M280 95.04V102.72 M300 103.84V113.16 M320 119.06V119.22 M340 122.67V123.53 M360 120.12V124.87" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,129.98 20,126.81 40,125.84 60,120.03 80,113.87 100,80.17 120,57.55 140,54.74 160,54.12 180,28.95 200,45.32 220,59.58 240,61.69 260,91.61 280,95.04 300,103.84 320,119.06 340,122.67 360,120.12" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,125.63 20,124.73 40,121.06 60,117.36 80,108.86 100,82.17 120,67.38 140,54.89 160,54.49 180,51.00 200,57.13 220,67.64 240,73.21 260,86.47 280,102.72 300,113.16 320,119.22 340,123.53 360,124.87" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -180,7 +178,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>1,500</span></div><div class="guide" style="top:33.333%"><span>1,000</span></div><div class="guide" style="top:66.667%"><span>500</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ北西側の実測とSmallの予測。実測のピークは14時台、予測は14時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ（地点17）の実測とSmallの予測。実測のピークは14時台、予測は14時台。">
 <path d="M0 129.98V127.88 M20 126.81V125.53 M40 125.84V121.06 M60 120.03V116.62 M80 113.87V109.00 M100 80.17V82.38 M120 57.55V68.57 M140 54.74V59.07 M160 54.12V58.85 M180 28.95V54.05 M200 45.32V57.64 M220 59.58V65.69 M240 61.69V71.67 M260 91.61V85.26 M280 95.04V102.29 M300 103.84V112.82 M320 119.06V120.13 M340 122.67V124.63 M360 120.12V126.46" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,129.98 20,126.81 40,125.84 60,120.03 80,113.87 100,80.17 120,57.55 140,54.74 160,54.12 180,28.95 200,45.32 220,59.58 240,61.69 260,91.61 280,95.04 300,103.84 320,119.06 340,122.67 360,120.12" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,127.88 20,125.53 40,121.06 60,116.62 80,109.00 100,82.38 120,68.57 140,59.07 160,58.85 180,54.05 200,57.64 220,65.69 240,71.67 260,85.26 280,102.29 300,112.82 320,120.13 340,124.63 360,126.46" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -201,7 +199,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>1,500</span></div><div class="guide" style="top:33.333%"><span>1,000</span></div><div class="guide" style="top:66.667%"><span>500</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ北西側の実測とBaseの予測。実測のピークは14時台、予測は14時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="総曲輪フェリオ（地点17）の実測とBaseの予測。実測のピークは14時台、予測は14時台。">
 <path d="M0 129.98V128.06 M20 126.81V125.67 M40 125.84V121.88 M60 120.03V117.51 M80 113.87V109.73 M100 80.17V84.13 M120 57.55V72.62 M140 54.74V63.69 M160 54.12V62.11 M180 28.95V57.88 M200 45.32V61.95 M220 59.58V69.34 M240 61.69V74.80 M260 91.61V88.45 M280 95.04V103.33 M300 103.84V112.62 M320 119.06V118.83 M340 122.67V123.60 M360 120.12V125.76" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,129.98 20,126.81 40,125.84 60,120.03 80,113.87 100,80.17 120,57.55 140,54.74 160,54.12 180,28.95 200,45.32 220,59.58 240,61.69 260,91.61 280,95.04 300,103.84 320,119.06 340,122.67 360,120.12" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,128.06 20,125.67 40,121.88 60,117.51 80,109.73 100,84.13 120,72.62 140,63.69 160,62.11 180,57.88 200,61.95 220,69.34 240,74.80 260,88.45 280,103.33 300,112.62 320,118.83 340,123.60 360,125.76" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -222,7 +220,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>3,000</span></div><div class="guide" style="top:33.333%"><span>2,000</span></div><div class="guide" style="top:66.667%"><span>1,000</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内・南側の実測と4週平均の予測。実測のピークは11時台、予測は17時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内南側（地点6）の実測と4週平均の予測。実測のピークは11時台、予測は17時台。">
 <path d="M0 125.53V127.67 M20 121.09V122.55 M40 110.00V113.74 M60 101.64V113.31 M80 91.92V99.23 M100 70.14V94.50 M120 14.78V98.06 M140 46.95V97.49 M160 50.64V99.85 M180 31.72V100.85 M200 37.84V105.12 M220 67.06V96.50 M240 76.69V88.45 M260 85.18V92.77 M280 96.76V104.05 M300 100.28V100.96 M320 103.36V108.21 M340 112.33V108.57 M360 116.25V114.76" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,125.53 20,121.09 40,110.00 60,101.64 80,91.92 100,70.14 120,14.78 140,46.95 160,50.64 180,31.72 200,37.84 220,67.06 240,76.69 260,85.18 280,96.76 300,100.28 320,103.36 340,112.33 360,116.25" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,127.67 20,122.55 40,113.74 60,113.31 80,99.23 100,94.50 120,98.06 140,97.49 160,99.85 180,100.85 200,105.12 220,96.50 240,88.45 260,92.77 280,104.05 300,100.96 320,108.21 340,108.57 360,114.76" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -243,7 +241,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>3,000</span></div><div class="guide" style="top:33.333%"><span>2,000</span></div><div class="guide" style="top:66.667%"><span>1,000</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内・南側の実測とMiniの予測。実測のピークは11時台、予測は17時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内南側（地点6）の実測とMiniの予測。実測のピークは11時台、予測は17時台。">
 <path d="M0 125.53V125.77 M20 121.09V123.86 M40 110.00V107.82 M60 101.64V105.21 M80 91.92V98.55 M100 70.14V89.12 M120 14.78V91.65 M140 46.95V89.20 M160 50.64V91.47 M180 31.72V94.42 M200 37.84V97.53 M220 67.06V90.27 M240 76.69V84.05 M260 85.18V87.40 M280 96.76V95.99 M300 100.28V97.81 M320 103.36V105.11 M340 112.33V108.99 M360 116.25V111.78" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,125.53 20,121.09 40,110.00 60,101.64 80,91.92 100,70.14 120,14.78 140,46.95 160,50.64 180,31.72 200,37.84 220,67.06 240,76.69 260,85.18 280,96.76 300,100.28 320,103.36 340,112.33 360,116.25" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,125.77 20,123.86 40,107.82 60,105.21 80,98.55 100,89.12 120,91.65 140,89.20 160,91.47 180,94.42 200,97.53 220,90.27 240,84.05 260,87.40 280,95.99 300,97.81 320,105.11 340,108.99 360,111.78" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -264,7 +262,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>3,000</span></div><div class="guide" style="top:33.333%"><span>2,000</span></div><div class="guide" style="top:66.667%"><span>1,000</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内・南側の実測とSmallの予測。実測のピークは11時台、予測は17時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内南側（地点6）の実測とSmallの予測。実測のピークは11時台、予測は17時台。">
 <path d="M0 125.53V123.78 M20 121.09V122.06 M40 110.00V107.70 M60 101.64V100.52 M80 91.92V92.22 M100 70.14V85.28 M120 14.78V86.50 M140 46.95V84.79 M160 50.64V88.98 M180 31.72V91.37 M200 37.84V92.81 M220 67.06V86.11 M240 76.69V83.03 M260 85.18V87.03 M280 96.76V94.94 M300 100.28V98.55 M320 103.36V106.39 M340 112.33V110.68 M360 116.25V114.40" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,125.53 20,121.09 40,110.00 60,101.64 80,91.92 100,70.14 120,14.78 140,46.95 160,50.64 180,31.72 200,37.84 220,67.06 240,76.69 260,85.18 280,96.76 300,100.28 320,103.36 340,112.33 360,116.25" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,123.78 20,122.06 40,107.70 60,100.52 80,92.22 100,85.28 120,86.50 140,84.79 160,88.98 180,91.37 200,92.81 220,86.11 240,83.03 260,87.03 280,94.94 300,98.55 320,106.39 340,110.68 360,114.40" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -285,7 +283,7 @@ today_medians = [
 <div class="leg"><i></i>実測<i></i>予測<i></i>絶対誤差</div>
 <div class="plot">
 <div class="guide" style="top:0.000%"><span>3,000</span></div><div class="guide" style="top:33.333%"><span>2,000</span></div><div class="guide" style="top:66.667%"><span>1,000</span></div><div class="guide" style="top:100.000%"><span>0</span></div>
-<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内・南側の実測とBaseの予測。実測のピークは11時台、予測は12時台。">
+<svg viewBox="0 0 360 132" preserveAspectRatio="none" role="img" aria-label="富山駅構内南側（地点6）の実測とBaseの予測。実測のピークは11時台、予測は12時台。">
 <path d="M0 125.53V124.81 M20 121.09V121.81 M40 110.00V107.57 M60 101.64V102.63 M80 91.92V92.72 M100 70.14V83.15 M120 14.78V83.39 M140 46.95V80.19 M160 50.64V84.14 M180 31.72V87.04 M200 37.84V89.24 M220 67.06V85.83 M240 76.69V82.93 M260 85.18V87.72 M280 96.76V93.94 M300 100.28V95.89 M320 103.36V103.53 M340 112.33V109.62 M360 116.25V113.38" stroke="var(--err)" stroke-width="2" vector-effect="non-scaling-stroke" fill="none" opacity=".68"/>
 <polyline points="0,125.53 20,121.09 40,110.00 60,101.64 80,91.92 100,70.14 120,14.78 140,46.95 160,50.64 180,31.72 200,37.84 220,67.06 240,76.69 260,85.18 280,96.76 300,100.28 320,103.36 340,112.33 360,116.25" fill="none" stroke="var(--ink)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" />
 <polyline points="0,124.81 20,121.81 40,107.57 60,102.63 80,92.72 100,83.15 120,83.39 140,80.19 160,84.14 180,87.04 200,89.24 220,85.83 240,82.93 260,87.72 280,93.94 300,95.89 320,103.53 340,109.62 360,113.38" fill="none" stroke="var(--pred)" stroke-width="2.5" vector-effect="non-scaling-stroke" stroke-linejoin="round" stroke-dasharray="6 4"/>
@@ -355,17 +353,17 @@ today_medians = [
 </style>
 ```
 
-「総曲輪フェリオ北西側」で Mini の予測を見ると、人通りのピークは予測も実測も 14 時台でした。ところが、予測した 920 人に対して実際に通ったのは 1,171 人。14 時台のオレンジの縦線が、この 251 人のずれです。
+「総曲輪フェリオ（地点17）」で Mini の予測を見ると、人通りのピークは予測も実測も 14 時台でした。ところが、予測した 920 人に対して実際に通ったのは 1,171 人。14 時台のオレンジの縦線が、この 251 人のずれです。
 
 19 時間分の絶対誤差を足すと約 1,279.4 人です。これを 19 で割ると **MAE は 67.34 人**、実測の合計 9,057 人で割って百分率にすると **WAPE は 14.13%** になります。
 
-次に、地点を「富山駅構内・南側」へ切り替えてみてください。11 時台は実測の 2,664 人に対して Mini の予測が約 917 人と、この 1 時間だけで 1,700 人以上外しています。この日の WAPE は **38.22%** でした。4 週平均や Small・Base に切り替えると、折れ線の動きや誤差の違いも比べられます。
+次に、地点を「富山駅構内南側（地点6）」へ切り替えてみてください。11 時台は実測の 2,664 人に対して Mini の予測が約 917 人と、この 1 時間だけで 1,700 人以上外しています。この日の WAPE は **38.22%** でした。4 週平均や Small・Base に切り替えると、折れ線の動きや誤差の違いも比べられます。
 
 ### 26 地点で過去 4 週平均と 3 つのモデルを比べる
 
 富山駅では大きく外した Mini ですが、ほかの日も含めるとどうでしょうか。2026 年 11 月 1 日〜12 月 5 日のデータで、過去 4 週平均と Mini・Small・Base を比べました。
 
-この期間は中央通り西口（地点 20）の実測が欠けていたので、対象は 26 地点です。当日と前日の実測、各方式の予測がそろったのは 35 日のうち 31 日でした。1 地点の 1 時間分を 1 枠と数え、どの方式も **31 日 × 26 地点 × 19 時間の計 15,314 枠** で採点しました。
+この期間は中央通り西口（地点20）の実測が欠けていたので、対象は 26 地点です。当日と前日の実測、各方式の予測がそろったのは 35 日のうち 31 日でした。1 地点の 1 時間分を 1 枠と数え、どの方式も **31 日 × 26 地点 × 19 時間の計 15,314 枠** で採点しました。
 
 過去 4 週平均は、たとえば土曜の 14 時台なら、同じ地点の過去 4 回の土曜の 14 時台を平均します。欠測があれば、値がある 3 回分を使いました。Chronos-3 はいずれも過去 28 日分を入力し、CPU で `float32` を使って推論しました。
 
@@ -384,9 +382,9 @@ Small では MAE がさらに 56.68 人まで下がりました。最も誤差�
 
 ### 雨が降り始めると人通りはどう変わるか
 
-富山駅の地図で、線路を挟んだ両側を見てみます。北側の 3〜5 番は、駅を出たところに広がる屋外の北口広場です。南側の 8 番は地下道の出入り口で、地下道を通る人に加えて、階段やエレベーターで上り下りする人も数えています。
+富山駅北口広場（地点3〜5）と、駅の反対側にある富山駅地下道南口（地点8）を比べてみます。地下道南口では、階段やエレベーターで上り下りする人も数えています。
 
-8 番のすぐそばに、もう一つ気になるカメラがあります。商業施設「マリエとやま」の西側で、地上の人通りを測る 11 番です。雨が降り始めたとき、この 2 地点では同じように人通りが変わるでしょうか。
+地下道南口のすぐそばにあるマリエ富山西側（地点11）では、地上の人通りを測っています。雨が降り始めると、地上と地下でどんな違いが出るでしょうか。
 
 2026 年 4 月 1 日〜12 月 12 日のうち、直前の 2 時間は雨が降らず、その後の 1 時間に 0.5 mm 以上降った日を選んでいます。対象は駅周辺で 47 日、商店街で 34 日です。
 
@@ -394,10 +392,10 @@ Small では MAE がさらに 56.68 人まで下がりました。最も誤差�
 
 | 地点 | 前 2 時間 | 降り始め | 1 時間後 | 2 時間後 |
 | --- | ---: | ---: | ---: | ---: |
-| 北口広場（03〜05） | −8.9% | −45.6% | −55.2% | −44.9% |
-| マリエ富山西側（11） | −7.9% | −36.0% | −41.8% | −35.6% |
-| 富山駅地下道南口（08） | +5.6% | +89.8% | +97.0% | +71.2% |
-| 商店街（アーケード内側 18・21・22） | +2.9% | +9.1% | +1.5% | +8.0% |
+| 富山駅北口広場（地点3〜5） | −8.9% | −45.6% | −55.2% | −44.9% |
+| マリエ富山西側（地点11） | −7.9% | −36.0% | −41.8% | −35.6% |
+| 富山駅地下道南口（地点8） | +5.6% | +89.8% | +97.0% | +71.2% |
+| 商店街のアーケード内（地点18・21・22） | +2.9% | +9.1% | +1.5% | +8.0% |
 
 降り始めの 1 時間後、北口広場の人通りは雨のない日より 55.2% 減っていました。駅の南側でも、地上のマリエ富山西側は 41.8% 減っています。ところが、すぐそばの **地下道南口では 97.0% 増え、ほぼ 2 倍** になりました。
 
