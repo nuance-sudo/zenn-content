@@ -2,7 +2,7 @@
 title: "Chronos-3で富山の人流予測してみた"
 emoji: "🐟"
 type: "tech"
-topics: ["chronos", "時系列予測", "python", "富山", "aws"]
+topics: ["chronos", "時系列予測", "時系列基盤モデル", "BuriKaigi", "aws"]
 published: false
 ---
 
